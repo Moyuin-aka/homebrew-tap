@@ -10,6 +10,12 @@ brew update
 brew upgrade --cask nowcast
 ```
 
+Nowcast also supports in-app updates through Sparkle. The cask declares
+`auto_updates true`. Current Homebrew can inspect the installed app version
+during a normal `brew upgrade` and skip it if it is already current or newer.
+Older Homebrew versions may skip self-updating casks by default; explicitly
+name the cask to request an update. Avoid running both installers concurrently.
+
 The cask installs the universal DMG from Nowcast's GitHub Releases and verifies
 its SHA-256. The application requires macOS 13
 or later. This release is ad-hoc signed and unnotarized; installation through

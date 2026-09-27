@@ -7,6 +7,7 @@ cask "nowcast" do
   desc "Menu bar app for sharing activity status"
   homepage "https://github.com/Moyuin-aka/Nowcast"
 
+  auto_updates true
   depends_on macos: :ventura
 
   app "Nowcast.app"
