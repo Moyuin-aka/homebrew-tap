@@ -1,6 +1,6 @@
 cask "nowcast" do
-  version "0.1.4"
-  sha256 "0f9465145985bd76ad24c6c77b6beca41b65f8d8c1b4400e85ba39cc6cb6d16e"
+  version "0.3.0"
+  sha256 "29412dc073ede68ed0199ae5843a25674af355bd556b357106859629dfa85d53"
 
   url "https://github.com/Moyuin-aka/Nowcast/releases/download/v#{version}/Nowcast-#{version}-universal.dmg"
   name "Nowcast"
